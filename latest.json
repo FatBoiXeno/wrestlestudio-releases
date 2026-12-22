@@ -3,6 +3,16 @@
   "product": "WrestleStudio",
   "channels": {
     "stable": null,
-    "test": null
+    "test": {
+      "version": "1.1.7-test",
+      "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v1.1.7-test/WrestleStudio-plugin-1.1.7-test.zip",
+      "sha256": "3388ed64657ba40fdaeebd8dd2066200ec892412751eca3fc1f6a842bad5e206",
+      "size": 170071,
+      "notes": "Test build of WrestleStudio's built-in updater: a new Updates page in the sidebar (under Setup) checks this page for new versions, downloads and checks them, and installs them when you close TRIBUTE. Nothing else changed from 1.1.6.",
+      "notes_url": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/tag/v1.1.7-test",
+      "min_tribute": "2.2.0",
+      "min_api": 1,
+      "published": "2026-12-21"
+    }
   }
 }
