@@ -4,12 +4,12 @@
   "channels": {
     "stable": null,
     "test": {
-      "version": "1.1.8-test",
-      "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v1.1.8-test/WrestleStudio-plugin-1.1.8-test.zip",
-      "sha256": "38c81d41dca83600a343cd139703befd5f510d6a3fba9fce45c3a616c5c987c1",
-      "size": 170073,
-      "notes": "Updater test: same WrestleStudio as 1.1.7-test with a new version number, published to prove that 1.1.7-test finds it, downloads it, checks it and installs it when TRIBUTE closes (settings kept, old version backed up).",
-      "notes_url": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/tag/v1.1.8-test",
+      "version": "1.1.7-test",
+      "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v1.1.7-test/WrestleStudio-plugin-1.1.7-test.zip",
+      "sha256": "0f38a9dc977263885778a129c9fc7ae82629390b98764108991313195c5da30c",
+      "size": 170641,
+      "notes": "Test build of WrestleStudio's built-in updater: a new Updates page in the sidebar (under Setup) checks this page for new versions, downloads and checks them, and installs them when you close TRIBUTE. Nothing else changed from 1.1.6.",
+      "notes_url": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/tag/v1.1.7-test",
       "min_tribute": "2.2.0",
       "min_api": 1,
       "published": "2026-12-21"
