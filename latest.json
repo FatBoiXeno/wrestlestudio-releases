@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "product": "WrestleStudio",
+  "channels": {
+    "stable": null,
+    "test": null
+  }
+}
