@@ -46,7 +46,7 @@ The updater only uses GitHub's public pages: no account, no key, no token.
     "stable": null,
     "test": {
       "version": "1.1.8-test",
-      "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v1.1.8-test/WrestleStudio-plugin-1.1.8-test.zip",
+      "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v1.1.8-test/WrestleStudio-plugin-1.1.8-test-1c83a78d.zip",
       "sha256": "<64 hex>",
       "size": 123456,
       "notes": "What changed",
@@ -60,4 +60,5 @@ The updater only uses GitHub's public pages: no account, no key, no token.
 ```
 
 A channel is `null` until something is published on it. Test builds are GitHub **pre-releases**.
-Each update zip holds `update.json` (every file with its size and SHA-256) and the `WrestleStudio` plugin folder.
+Each update zip (`WrestleStudio-plugin-<version>-<first 8 of its sha256>.zip`, so every build has its own address)
+holds `update.json` (every file with its size and SHA-256) and the `WrestleStudio` plugin folder.
