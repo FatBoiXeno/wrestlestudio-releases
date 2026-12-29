@@ -2,7 +2,22 @@
   "schema": 1,
   "product": "WrestleStudio",
   "channels": {
-    "stable": null,
+    "stable": {
+      "version": "2.0.1",
+      "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v2.0.1/WrestleStudio-plugin-2.0.1-0eb8ad6d.zip",
+      "sha256": "0eb8ad6dc604e30043ec7174704a18162e72f62a60e90f72623af89d07b3ad5b",
+      "size": 1123066,
+      "notes": "WrestleStudio 2.0.1: new Report a bug page (send a bug straight to Xeno - you see exactly what is sent first) and My reports (status and Xeno's replies, with a reply box). No tool or game plugin changes.",
+      "notes_url": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/tag/v2.0.1",
+      "min_tribute": "",
+      "min_api": 1,
+      "published": "2026-12-29",
+      "dev": {
+        "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v2.0.1/WrestleStudio-plugin-2.0.1-dev-1dd57d3d.zip",
+        "sha256": "1dd57d3d791f92addce3c3f94dc41fc4c2fe0a586e2ab7ebdb21c8e4f9667b40",
+        "size": 1123398
+      }
+    },
     "test": {
       "version": "1.1.8-test",
       "zip": "https://github.com/FatBoiXeno/wrestlestudio-releases/releases/download/v1.1.8-test/WrestleStudio-plugin-1.1.8-test-1c83a78d.zip",
